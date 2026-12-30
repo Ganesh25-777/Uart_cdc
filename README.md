@@ -7,7 +7,7 @@ A synthesizable **8N1 UART (Universal Asynchronous Receiver-Transmitter)** imple
 * **Clock Domain Crossing (CDC) & Metastability Protection:** Uses a 2-flop synchronizer (`rx_sync1`, `rx_sync2`) to safely transfer asynchronous serial data into the receiver's clock domain without metastability.
 * **Mid-Bit Sampling:** Detects the Start bit falling edge, waits half a bit period (`hcpb`) to verify the Start bit center, and samples all 8 data bits (`D0`–`D7`) and the Stop bit at their exact midpoints.
 * **Edge-Triggered Transmission:** Synchronizes `BTNC` with a 2-flop synchronizer and rising-edge detector so one button press sends a single byte cleanly.
-* **Hardware Verified:** Verified in behavioral simulation (`uart_tb.v`) across 100 MHz and 50 MHz domains and deployed on the Nexys A7-100T using slide switches (`SW[7:0]`), push-buttons (`BTNC`, `BTNU`), and onboard LEDs (`LED[7:0]`).
+* **Hardware Verified:** Verified in behavioral simulation (`uart_tb.v`) across 100 MHz and 50 MHz domains and deployed on the Nexys A7-100T using slide switches (`SW[7:0]`), push-buttons (`BTNC`, `BTNU`), and onboard LEDs (`LED[7:0]`). 
 
 ## Repository Structure
 ```text
