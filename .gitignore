@@ -1,0 +1,32 @@
+# Vivado generated build and cache directories
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+.Xil/
+
+# Vivado logs and journal files
+*.jou
+*.log
+*.str
+*.dmp
+vivado*.backup.jou
+vivado*.backup.log
+webtalk*
+
+# Bitstreams and binary outputs (uncomment if you want to track .bit files)
+*.bit
+*.bin
+*.ltx
+*.mcs
+
+# Simulation waveforms and Verilator build folders
+*.vcd
+*.wdb
+obj_dir/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
