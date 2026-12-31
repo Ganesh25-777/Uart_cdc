@@ -60,4 +60,4 @@ Uart_cdc/
 3. **Hardware Deployment (Nexys A7-100T):**
    * Ensure `uart_top.v` is set as the design top module.
    * Run **Synthesis → Implementation → Generate Bitstream** and program the board via Hardware Manager.
-   * Set an 8-bit pattern on `SW[7:0]` and press **`BTNC`** to transmit; press **`BTNU`** to reset.
+   * Set an 8-bit pattern on `SW[7:0]` and press **`BTNC`** to transmit; press **`BTNU`** to reset .
